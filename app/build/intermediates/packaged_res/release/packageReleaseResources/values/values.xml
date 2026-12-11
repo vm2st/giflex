@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="giflex_window_bg">#FF140B0B</color>
+    <color name="ic_launcher_background">#FF892929</color>
+    <string name="app_name">GIFlex</string>
+    <style name="Theme.GIFlex" parent="Theme.GIFlex.Base"/>
+    <style name="Theme.GIFlex.Base" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/giflex_window_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

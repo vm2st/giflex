@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-hdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-mdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-hdpi_ic_launcher_monochrome.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-hdpi\\ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-xxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-xxxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-xxxhdpi\\ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable_ic_launcher_monochrome.xml.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable\\ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-xxxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-anydpi-v33\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-anydpi-v33_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-anydpi-v33\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-xxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-xxhdpi\\ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-mdpi_ic_launcher_monochrome.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-mdpi\\ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.vm2st.giflex.app-debug-46:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.vm2st.giflex.app-main-48:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-xhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\drawable-xhdpi_ic_launcher_monochrome.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\drawable-xhdpi\\ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-debug-46:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vikto\\.gradle\\daemon\\8.11.1\\com.vm2st.giflex.app-main-48:\\mipmap-hdpi\\ic_launcher_round.png"
+    }
+]

@@ -1,0 +1,1 @@
+# GIFlex release rules

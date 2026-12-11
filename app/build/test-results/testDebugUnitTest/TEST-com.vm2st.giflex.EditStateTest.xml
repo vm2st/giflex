@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vm2st.giflex.EditStateTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-10T19:02:45" hostname="WINDOWS11PRO" time="0.041">
+  <properties/>
+  <testcase name="moveSelectionToSamePosition_isNoOp" classname="com.vm2st.giflex.EditStateTest" time="0.018"/>
+  <testcase name="moveLeftAtStart_isNoOp" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="copyThenPaste_insertsAtPlayhead" classname="com.vm2st.giflex.EditStateTest" time="0.02"/>
+  <testcase name="undo_restoresPreviousStateAndDirtyFlag" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="delaysFollowFrames" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="moveSelectionTo_clampsTooFarRight" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="keepSelection_trimsEverythingElse" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="deleteAll_frames_keepsUndoWorking" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="cut_removesAndKeepsClipboard" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="moveLeftAndRight_shiftSelectionByOneFrame" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="moveSelectionTo_placesBlockAtRequestedPosition" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <testcase name="deleteSelection_removesRangeAndKeepsNeighbours" classname="com.vm2st.giflex.EditStateTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

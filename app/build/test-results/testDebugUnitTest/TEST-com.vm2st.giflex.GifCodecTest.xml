@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vm2st.giflex.GifCodecTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-10T19:02:45" hostname="WINDOWS11PRO" time="0.11">
+  <properties/>
+  <testcase name="pillowMovingSquare_composesToExpectedFrames" classname="com.vm2st.giflex.GifCodecTest" time="0.021"/>
+  <testcase name="timeline_mapsTimeToFrames" classname="com.vm2st.giflex.GifCodecTest" time="0.004"/>
+  <testcase name="solidColorFrame_keepsItsColor" classname="com.vm2st.giflex.GifCodecTest" time="0.012"/>
+  <testcase name="customLocalTablePartialFrame_isComposedWithTransparency" classname="com.vm2st.giflex.GifCodecTest" time="0.004"/>
+  <testcase name="ownAnimation_encodesAndDecodesExactly" classname="com.vm2st.giflex.GifCodecTest" time="0.003"/>
+  <testcase name="exporter_appliesEditOrderAndDelays" classname="com.vm2st.giflex.GifCodecTest" time="0.023"/>
+  <testcase name="pillowTransparency_isRespected" classname="com.vm2st.giflex.GifCodecTest" time="0.002"/>
+  <testcase name="ownEncoder_survivesDictionaryReset" classname="com.vm2st.giflex.GifCodecTest" time="0.029"/>
+  <testcase name="customManyFrames_surviveParsingAndTimeline" classname="com.vm2st.giflex.GifCodecTest" time="0.007"/>
+  <testcase name="customInterlacedFixture_decodesRowsInCorrectOrder" classname="com.vm2st.giflex.GifCodecTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

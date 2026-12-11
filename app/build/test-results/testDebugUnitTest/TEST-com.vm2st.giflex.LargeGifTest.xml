@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vm2st.giflex.LargeGifTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-10T19:02:45" hostname="WINDOWS11PRO" time="1.921">
+  <properties/>
+  <testcase name="largeGif_parsesAndCompositesSampledFrames" classname="com.vm2st.giflex.LargeGifTest" time="1.921"/>
+  <system-out><![CDATA[GIFlex stress: 39 МБ, 54028 кадров, 60x60, индексация 32 мс
+GIFlex stress: композит 54028 кадров за 1851 мс
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
